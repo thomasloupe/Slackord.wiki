@@ -5,7 +5,7 @@ This usually means that you attempted to post messages while parsing was still h
 ## Troubleshooting for Linux:
 No reported issues so far.
 
-## Troubleshooting for Mac:
+## Troubleshooting for Linux/Mac:
 1. **I get a message on Mac about Slackord2 not being verified.**  
 `Apple Logo>System Preferences>Security & Privacy>General.`  
 `Click the lock on the bottom-left, log in to make changes.`  
@@ -18,7 +18,6 @@ Open Terminal and execute the following commands:
 `chmod +x *`  
 `chmod +x Slackord`  
   
-  
-3. **I get an error message about ibhostfxr.dylib when trying to run Slackord2 on Mac**  
-Open Terminal and execute the following command:  
-`sudo xattr -r -d com.apple.quarantine /path/to/folder`  
+    
+3. **I get `String '' was not recognized as a valid DateTime` when using Slackord.
+Either move or remove all JSON files that aren't named with a DateTime format from the `Files` directory.
