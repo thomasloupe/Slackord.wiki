@@ -2,9 +2,7 @@
 1. **I get a "Collection was modified; enumeration operation may not execute" error message.**  
 This usually means that you attempted to post messages while parsing was still happening. Wait until parsing has fully completed then invoke Slackord2 to post messages.
 
-## Troubleshooting for Linux:
-No reported issues so far.
-
+    
 ## Troubleshooting for Linux/Mac:
 1. **I get a message on Mac about Slackord2 not being verified.**  
 `Apple Logo>System Preferences>Security & Privacy>General.`  
