@@ -17,5 +17,5 @@ Open Terminal and execute the following commands:
 `chmod +x Slackord`  
   
     
-3. **I get `String '' was not recognized as a valid DateTime` when using Slackord.**
+3. **I get `String '' was not recognized as a valid DateTime` when using Slackord.**    
 Either move or remove all JSON files that aren't named with a DateTime format from the `Files` directory.
