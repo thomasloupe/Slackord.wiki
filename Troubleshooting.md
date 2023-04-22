@@ -10,7 +10,7 @@ This usually means that you attempted to post messages while parsing was still h
 `Select "Allow Anyway" for any files related to Slackord2.`  
   
   
-2. **I get a "permission denied" error in Terminal when trying to run Slackord2 on Mac.**  
+2. **I get a "permission denied" error in Terminal when trying to run Slackord2 on Mac.**
 Open Terminal and execute the following commands:  
 `cd /path/to/Slackord2/folder/here`  
 `chmod +x *`  
