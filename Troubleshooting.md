@@ -8,14 +8,13 @@ This usually means that you attempted to post messages while parsing was still h
 `Apple Logo>System Preferences>Security & Privacy>General.`  
 `Click the lock on the bottom-left, log in to make changes.`  
 `Select "Allow Anyway" for any files related to Slackord2.`  
-  
-  
-2. **I get a "permission denied" error in Terminal when trying to run Slackord2 on Mac.**
+2. **I get a "permission denied" error in Terminal when trying to run Slackord2 on Mac.**  
 Open Terminal and execute the following commands:  
 `cd /path/to/Slackord2/folder/here`  
 `chmod +x *`  
 `chmod +x Slackord`  
   
     
-3. **I get `String '' was not recognized as a valid DateTime` when using Slackord.**    
-Either move or remove all JSON files that aren't named with a DateTime format from the `Files` directory.
+3. **I get `String '' was not recognized as a valid DateTime` when using Slackord.**  
+Either move or remove all JSON files that aren't named with a DateTime format from the `Files` directory.  
+If you are using Slackdump, you need to rename the file the error mentions to a datetime format. Ex: `yyyy-MM-DD`.  
